@@ -1,0 +1,6 @@
+{
+  "name": "SolarFlow AI",
+  "description": "Intelligent solar energy platform featuring an AI solar assistant, smart 3D rooftop solar calculator, and engineer site inspection booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
